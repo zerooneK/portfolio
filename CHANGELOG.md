@@ -13,6 +13,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
+- **Real photo avatar:** downloaded the user's photo into
+  `public/avatar.jpg` (local file, no hotlink to Facebook's expiring CDN)
+  and set `profile.avatar` to `/avatar.jpg`; removed the placeholder
+  `public/avatar.svg`.
 - **Projects:** added two more real projects — 📄 Resume Craft
   (`resume-builder`) and 💰 Account Book (`account_book`) — both with real
   GitHub links. Projects section now shows 7 cards.

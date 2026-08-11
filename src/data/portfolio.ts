@@ -17,7 +17,7 @@ export const profile = {
   location: 'Bangkok, Thailand',
   availability: 'Open to opportunities',
   email: 'ig.karn21@gmail.com',
-  avatar: '/avatar.svg',
+  avatar: '/avatar.jpg',
   resumeUrl: '#',
   socials: [
     { id: 'github', label: 'GitHub', url: 'https://github.com/zerooneK' },
