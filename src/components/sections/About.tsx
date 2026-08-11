@@ -105,7 +105,7 @@ export default function About() {
                     </p>
                   </div>
                   <p className="mt-1 text-xs text-zinc-500 dark:text-zinc-400">
-                    Currently shipping with React, TypeScript & Tailwind
+                    Currently building with Go, TypeScript & Python
                   </p>
                 </div>
               }

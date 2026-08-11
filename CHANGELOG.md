@@ -13,6 +13,21 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
+- **Real content imported from GitHub** (`zerooneK/personal-wesite`
+  `data/portfolio.js`):
+  - Role → **Backend Developer**; tagline → “Building scalable backend
+    systems and exploring AI.”; availability → “Open to opportunities”.
+  - About bio + highlights rewritten around Go/TypeScript backend work and
+    AI exploration (`profile.bio`, `profile.highlights`).
+  - Skills (marquee + categories) updated to the real stack: Go, Python,
+    TypeScript, PostgreSQL, Docker, Redis, gRPC, Node.js, AI/automation.
+  - **Projects:** replaced all 6 placeholder projects with the 5 real ones
+    (Book Store Go+React, Fitness Booking, Multi AI Agent, AI PoC, OpenCode
+    fork) with real GitHub links.
+  - **Socials:** only GitHub (`https://github.com/zerooneK`); placeholder
+    LinkedIn / X / Dribbble entries removed.
+  - Page `<title>` / meta / OG updated for “Backend Developer”; About photo
+    card overlay text updated.
 - **Contact email:** → `ig.karn21@gmail.com` (Contact section, mailto
   links and socials entry).
 - **Stats:** reduced to a single truthful counter — “1+ Years of
