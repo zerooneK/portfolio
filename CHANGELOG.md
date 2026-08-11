@@ -11,6 +11,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+
+- **Projects:** added two more real projects — 📄 Resume Craft
+  (`resume-builder`) and 💰 Account Book (`account_book`) — both with real
+  GitHub links. Projects section now shows 7 cards.
+
 ### Changed
 
 - **Real content imported from GitHub** (`zerooneK/personal-wesite`

@@ -106,15 +106,26 @@ export const projects: Project[] = [
     featured: true,
   },
   {
-    title: 'Fitness Booking System',
+    title: 'Resume Craft — AI Resume Builder',
     description:
-      'An internal booking system for employees to reserve fitness sessions, built with Go.',
-    tags: ['Go', 'Booking'],
-    gradient: 'from-emerald-600 via-teal-500 to-cyan-400',
-    emoji: '🏋️',
+      'A real-time resume builder with split-screen live preview, drag-and-drop reordering, multiple templates, PDF export and auto-save — powered by an AI workflow.',
+    tags: ['Next.js', 'TypeScript', 'AI', 'Tailwind'],
+    gradient: 'from-rose-500 via-pink-500 to-purple-500',
+    emoji: '📄',
     year: '2026',
     liveUrl: '#',
-    codeUrl: 'https://github.com/zerooneK/fitness-booking',
+    codeUrl: 'https://github.com/zerooneK/resume-builder',
+  },
+  {
+    title: 'Account Book',
+    description:
+      'A full-stack income & expense tracker with authentication, role-based admin panel, multi-account money transfers, ACID-safe transactions and a financial dashboard.',
+    tags: ['Next.js', 'Drizzle ORM', 'SQLite', 'Auth'],
+    gradient: 'from-teal-600 via-emerald-500 to-lime-400',
+    emoji: '💰',
+    year: '2026',
+    liveUrl: '#',
+    codeUrl: 'https://github.com/zerooneK/account_book',
   },
   {
     title: 'Multi AI Agent',
@@ -136,6 +147,17 @@ export const projects: Project[] = [
     year: '2026',
     liveUrl: '#',
     codeUrl: 'https://github.com/zerooneK/ai-poc',
+  },
+  {
+    title: 'Fitness Booking System',
+    description:
+      'An internal booking system for employees to reserve fitness sessions, built with Go.',
+    tags: ['Go', 'Booking'],
+    gradient: 'from-emerald-600 via-teal-500 to-cyan-400',
+    emoji: '🏋️',
+    year: '2026',
+    liveUrl: '#',
+    codeUrl: 'https://github.com/zerooneK/fitness-booking',
   },
   {
     title: 'OpenCode (Fork)',
