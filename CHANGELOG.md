@@ -13,6 +13,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
+- **Live deployment:** site deployed to Vercel at
+  `https://portfolio-lovat-iota-qkyfhibrkc.vercel.app/` (auto-redeploys on
+  every push to `main`). Added `og:url` meta tag and a live-site link in
+  the README.
 - **README refresh:** updated the features list to reflect the current
   site (13 React Bits components, no cursor effect, real content).
 - **Real photo avatar:** downloaded the user's photo into

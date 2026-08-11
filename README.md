@@ -1,5 +1,7 @@
 # Portfolio — Nonthakan Senisrisakun
 
+🔗 **Live site:** https://portfolio-lovat-iota-qkyfhibrkc.vercel.app/
+
 A premium, single-page portfolio built with **React 19**, **TypeScript**,
 **Tailwind CSS v4**, [**React Bits**](https://reactbits.dev) animated
 components, and **Motion** (Framer Motion).
