@@ -114,7 +114,7 @@ export default function About() {
         </div>
 
         {/* Stats */}
-        <div className="mt-24 grid grid-cols-2 gap-px overflow-hidden rounded-3xl border border-zinc-200 bg-zinc-200 lg:grid-cols-4 dark:border-white/10 dark:bg-white/10">
+        <div className="mt-24 grid grid-cols-1 gap-px overflow-hidden rounded-3xl border border-zinc-200 bg-zinc-200 sm:grid-cols-2 lg:grid-cols-4 dark:border-white/10 dark:bg-white/10">
           {profile.stats.map(stat => (
             <div
               key={stat.label}

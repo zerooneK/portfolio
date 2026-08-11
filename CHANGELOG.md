@@ -13,6 +13,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
+- **Contact email:** → `ig.karn21@gmail.com` (Contact section, mailto
+  links and socials entry).
+- **Stats:** reduced to a single truthful counter — “1+ Years of
+  experience”. Removed the placeholder “Projects shipped”, “Countries
+  worked in” and “Happy clients” counters; hero and About stat layouts
+  now adapt to any number of stats.
 - **Persona:** name → Nonthakan Senisrisakun, role → AI Developer, location
   → Bangkok, Thailand, availability → “Available for AI projects”.
 - **Hero tagline** rewritten around AI-focused work (LLMs, agentic

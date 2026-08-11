@@ -15,7 +15,7 @@ export const profile = {
     'I design, build and ship AI-powered products — turning large language models, agentic workflows and messy data into polished, human-friendly experiences people actually use.',
   location: 'Bangkok, Thailand',
   availability: 'Available for AI projects',
-  email: 'hello@nonthakan.dev',
+  email: 'ig.karn21@gmail.com',
   avatar: '/avatar.svg',
   resumeUrl: '#',
   socials: [
@@ -23,13 +23,10 @@ export const profile = {
     { id: 'linkedin', label: 'LinkedIn', url: 'https://linkedin.com' },
     { id: 'x', label: 'X / Twitter', url: 'https://x.com' },
     { id: 'dribbble', label: 'Dribbble', url: 'https://dribbble.com' },
-    { id: 'email', label: 'Email', url: 'mailto:hello@nonthakan.dev' },
+    { id: 'email', label: 'Email', url: 'mailto:ig.karn21@gmail.com' },
   ],
   stats: [
-    { value: 6, suffix: '+', label: 'Years of experience' },
-    { value: 42, suffix: '+', label: 'Projects shipped' },
-    { value: 25, suffix: '+', label: 'Happy clients' },
-    { value: 9, suffix: '', label: 'Countries worked in' },
+    { value: 1, suffix: '+', label: 'Years of experience' },
   ],
   /** About-section paragraphs — each string is one paragraph. */
   bio: [

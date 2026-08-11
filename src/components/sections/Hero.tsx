@@ -106,12 +106,9 @@ export default function Hero() {
         </div>
 
         {/* Stats */}
-        <div className="mt-16 grid w-full max-w-3xl grid-cols-2 gap-y-10 sm:grid-cols-4">
-          {profile.stats.map((stat, i) => (
-            <div
-              key={stat.label}
-              className={`flex flex-col items-center ${i !== 0 ? 'sm:border-l sm:border-zinc-900/10 sm:dark:border-white/10' : ''}`}
-            >
+        <div className="mt-16 flex w-full max-w-3xl flex-wrap items-center justify-center gap-x-14 gap-y-8">
+          {profile.stats.map(stat => (
+            <div key={stat.label} className="flex flex-col items-center">
               <div className="font-display text-3xl font-bold text-zinc-900 sm:text-4xl dark:text-white">
                 <CountUp to={stat.value} duration={2.2} />
                 <span className="text-gradient">{stat.suffix}</span>
