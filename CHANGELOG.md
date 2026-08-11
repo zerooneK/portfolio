@@ -11,6 +11,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Removed
+
+- **SplashCursor (fluid mouse-trail effect)** — removed entirely per user
+  preference. Deleted `src/components/react-bits/SplashCursor.tsx` and its
+  lazy import + fine-pointer gate in `src/App.tsx`. This also drops the
+  separate WebGL chunk from the production bundle.
+
 ## [1.0.0] - 2026-08-12
 
 ### Added
