@@ -13,6 +13,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
+- **README refresh:** updated the features list to reflect the current
+  site (13 React Bits components, no cursor effect, real content).
 - **Real photo avatar:** downloaded the user's photo into
   `public/avatar.jpg` (local file, no hotlink to Facebook's expiring CDN)
   and set `profile.avatar` to `/avatar.jpg`; removed the placeholder

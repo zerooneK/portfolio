@@ -10,11 +10,13 @@ components, and **Motion** (Framer Motion).
   to the system preference, no flash of the wrong theme.
 - 🎨 **Animated hero** — WebGL Aurora background, blur-text name, gradient
   role text, star-border CTAs and animated counters.
-- 🧩 **React Bits components** — 14 vendored components under
+- 🧩 **React Bits components** — 13 vendored components under
   `src/components/react-bits/` (scroll marquee, tilted cards, spotlight
-  cards, decrypted email, social dock, fluid cursor, and more).
-- ♿ **Accessible & fast** — `prefers-reduced-motion` support, aria labels,
-  lazy-loaded WebGL cursor (desktop only).
+  cards, decrypted email, social dock, star-border buttons, and more).
+- 🖼️ **Real content** — your name, bio, skills, projects and photo all live
+  in one editable data file.
+- ♿ **Accessible & fast** — `prefers-reduced-motion` support and aria
+  labels throughout.
 
 ## 🚀 Getting started
 
