@@ -27,24 +27,17 @@ export default function About() {
               clicking through.
             </ScrollReveal>
 
-            <p className="mt-8 text-lg leading-relaxed text-zinc-600 dark:text-zinc-400">
-              I&apos;m {profile.name.toLowerCase()} — a {profile.role.toLowerCase()} based in{' '}
-              {profile.location}. For the past six years I&apos;ve partnered with startups and
-              scale-ups to turn ambitious ideas into products people genuinely enjoy using.
-            </p>
-            <p className="mt-5 text-lg leading-relaxed text-zinc-600 dark:text-zinc-400">
-              My sweet spot is the intersection of engineering and design: I prototype in the
-              browser, obsess over motion and micro-interactions, and sweat the details of
-              accessibility and performance until everything feels effortless.
-            </p>
+            {profile.bio.map((paragraph, index) => (
+              <p
+                key={index}
+                className={`text-lg leading-relaxed text-zinc-600 dark:text-zinc-400 ${index === 0 ? 'mt-8' : 'mt-5'}`}
+              >
+                {paragraph}
+              </p>
+            ))}
 
             <ul className="mt-8 grid gap-3 sm:grid-cols-2">
-              {[
-                'Pixel-perfect, accessible UIs',
-                'Motion & micro-interactions',
-                'Performance-first mindset',
-                'Design systems & tokens',
-              ].map(item => (
+              {profile.highlights.map(item => (
                 <li key={item} className="flex items-center gap-3 text-zinc-700 dark:text-zinc-300">
                   <span className="grid h-6 w-6 shrink-0 place-items-center rounded-full bg-gradient-to-br from-violet-600 to-fuchsia-600 text-[11px] font-bold text-white shadow-md shadow-violet-500/30">
                     ✓

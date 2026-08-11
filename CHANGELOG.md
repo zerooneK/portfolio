@@ -11,6 +11,21 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+
+- **Persona:** name → Nonthakan Senisrisakun, role → AI Developer, location
+  → Bangkok, Thailand, availability → “Available for AI projects”.
+- **Hero tagline** rewritten around AI-focused work (LLMs, agentic
+  workflows, production AI products).
+- **About section** now renders a 3-paragraph AI-developer bio from
+  `src/data/portfolio.ts` (`profile.bio`) plus an AI-focused highlights
+  checklist (`profile.highlights`).
+- **Skills** marquee + category cards updated to an AI/ML stack (LLMs,
+  LangChain, RAG, vector DBs, Python, FastAPI, prompt evals, …).
+- **Page metadata:** `<title>`, meta description and OG tags updated;
+  favicon monogram changed from “A” to “N”.
+- **README** title updated.
+
 ### Removed
 
 - **SplashCursor (fluid mouse-trail effect)** — removed entirely per user

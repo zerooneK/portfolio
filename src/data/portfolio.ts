@@ -7,15 +7,15 @@
  */
 
 export const profile = {
-  name: 'Alex Carter',
-  firstName: 'Alex',
-  initials: 'AC',
-  role: 'Creative Frontend Engineer',
+  name: 'Nonthakan Senisrisakun',
+  firstName: 'Nonthakan',
+  initials: 'NS',
+  role: 'AI Developer',
   tagline:
-    "I design and build immersive web experiences — where thoughtful motion, bold typography and clean code come together to make brands unforgettable.",
-  location: 'Berlin, Germany',
-  availability: 'Available for freelance work',
-  email: 'hello@alexcarter.dev',
+    'I design, build and ship AI-powered products — turning large language models, agentic workflows and messy data into polished, human-friendly experiences people actually use.',
+  location: 'Bangkok, Thailand',
+  availability: 'Available for AI projects',
+  email: 'hello@nonthakan.dev',
   avatar: '/avatar.svg',
   resumeUrl: '#',
   socials: [
@@ -23,7 +23,7 @@ export const profile = {
     { id: 'linkedin', label: 'LinkedIn', url: 'https://linkedin.com' },
     { id: 'x', label: 'X / Twitter', url: 'https://x.com' },
     { id: 'dribbble', label: 'Dribbble', url: 'https://dribbble.com' },
-    { id: 'email', label: 'Email', url: 'mailto:hello@alexcarter.dev' },
+    { id: 'email', label: 'Email', url: 'mailto:hello@nonthakan.dev' },
   ],
   stats: [
     { value: 6, suffix: '+', label: 'Years of experience' },
@@ -31,47 +31,60 @@ export const profile = {
     { value: 25, suffix: '+', label: 'Happy clients' },
     { value: 9, suffix: '', label: 'Countries worked in' },
   ],
+  /** About-section paragraphs — each string is one paragraph. */
+  bio: [
+    "I'm Nonthakan Senisrisakun — an AI Developer based in Bangkok, Thailand. I specialise in building production-grade AI systems: integrating large language models into real products, designing agentic workflows, and engineering reliable pipelines for retrieval-augmented generation.",
+    'Beyond the model layer, I care deeply about the surface people touch. I prototype in the browser, craft clean interfaces with React and TypeScript, and obsess over evaluation, observability and prompt quality until an AI feature feels less like a demo — and more like a product.',
+    "Whether it's a customer-facing copilot, an internal automation suite, or a proof-of-concept that needs to scale, I take it from 'works on my machine' to something you can trust in production.",
+  ],
+  /** Checklist shown in the About section. */
+  highlights: [
+    'LLM integration & agentic workflows',
+    'RAG & vector search pipelines',
+    'Prompt engineering & evals',
+    'Production AI systems',
+  ],
 }
 
 export const skills = {
   marquee: [
+    'LLMs',
+    'LangChain',
+    'Python',
+    'RAG',
+    'Vector DBs',
+    'OpenAI',
     'React',
     'TypeScript',
-    'Next.js',
-    'Tailwind CSS',
-    'Motion',
-    'Node.js',
-    'GraphQL',
-    'Three.js',
-    'Figma',
-    'Vite',
-    'Playwright',
-    'Storybook',
+    'FastAPI',
+    'Prompt Engineering',
+    'Docker',
+    'GitHub Actions',
   ],
   categories: [
     {
-      title: 'Frontend',
-      icon: '⚛️',
-      blurb: 'Interfaces that feel alive — accessible, performant and obsessively detailed.',
-      items: ['React', 'TypeScript', 'Next.js', 'Vite', 'Tailwind CSS', 'Motion', 'Zustand'],
+      title: 'AI & LLMs',
+      icon: '🤖',
+      blurb: 'Shipping AI features that are reliable, observable and genuinely useful — not just demos.',
+      items: ['OpenAI', 'Claude', 'LangChain', 'LlamaIndex', 'RAG', 'Fine-tuning'],
     },
     {
       title: 'Backend & APIs',
       icon: '🗄️',
       blurb: 'Robust services and APIs that scale quietly behind the scenes.',
-      items: ['Node.js', 'Express', 'GraphQL', 'PostgreSQL', 'Redis', 'tRPC', 'Prisma'],
+      items: ['Python', 'FastAPI', 'Node.js', 'PostgreSQL', 'Redis', 'Docker'],
     },
     {
-      title: 'Design & Motion',
-      icon: '✨',
-      blurb: 'Prototypes, design systems and micro-interactions with a premium feel.',
-      items: ['Figma', 'Design Systems', 'GSAP', 'Three.js', 'WebGL', 'Lottie'],
+      title: 'Frontend & Tools',
+      icon: '⚛️',
+      blurb: 'Clean interfaces for AI products — chat UIs, dashboards and tooling.',
+      items: ['React', 'TypeScript', 'Next.js', 'Tailwind CSS', 'Vite', 'Motion'],
     },
     {
-      title: 'Tooling & Testing',
-      icon: '🛠️',
-      blurb: 'Shipping with confidence through automation and quality gates.',
-      items: ['Vitest', 'Playwright', 'Storybook', 'Docker', 'GitHub Actions', 'Vercel'],
+      title: 'ML Ops & Quality',
+      icon: '🔬',
+      blurb: 'Making sure the system works today, and keeps working tomorrow.',
+      items: ['Prompt evals', 'LangSmith', 'Observability', 'GitHub Actions', 'Testing', 'CI/CD'],
     },
   ],
 }

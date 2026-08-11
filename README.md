@@ -1,4 +1,4 @@
-# Portfolio — Alex Carter
+# Portfolio — Nonthakan Senisrisakun
 
 A premium, single-page portfolio built with **React 19**, **TypeScript**,
 **Tailwind CSS v4**, [**React Bits**](https://reactbits.dev) animated
