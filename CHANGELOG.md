@@ -1,0 +1,61 @@
+# Changelog
+
+All notable changes to this project are documented in this file.
+
+The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
+and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
+
+> **Convention:** every time something changes — a new feature, a fixed bug, a
+> dependency update, or new/removed content in `src/data/portfolio.ts` — update
+> this file **in the same commit** as the change itself.
+
+## [Unreleased]
+
+## [1.0.0] - 2026-08-12
+
+### Added
+
+- **Project scaffold:** Vite 8 + React 19 + TypeScript + Tailwind CSS v4 (via
+  `@tailwindcss/vite`), with `motion`, `ogl` and `gsap` for animation.
+- **13 React Bits components** vendored under `src/components/react-bits/`
+  (TS + Tailwind variants): `Aurora`, `BlurText`, `GradientText`, `ShinyText`,
+  `ScrollVelocity`, `CountUp`, `DecryptedText`, `ScrollReveal`, `SpotlightCard`,
+  `TiltedCard`, `Dock`, `SplashCursor`, `StarBorder`, `Magnet`.
+- **Theme toggle (dark/light):** animated sun/moon button in the navbar with
+  `localStorage` persistence, system-preference fallback, FOUC-free
+  pre-hydration script in `index.html`, and live-recoloring of the Aurora
+  hero background on toggle.
+- **Hero section:** Aurora WebGL background, letter-by-letter blur name,
+  animated gradient role text, availability badge, star-border + magnetic
+  CTAs, animated stat counters and a scroll indicator.
+- **Skills marquee:** two-row velocity-driven scrolling band of outlined
+  skill names (edge-faded with a CSS mask).
+- **About section:** GSAP scroll-reveal statement, 3D tilted avatar card with
+  glass status overlay, feature checklist and animated stat counters.
+- **Skills section:** spotlight category cards with interactive tech chips.
+- **Projects section:** spotlight cards with gradient covers, tags, year
+  badges, live/code links and a featured full-width card.
+- **Contact section:** gradient panel with decrypted email (view + hover),
+  magnifying social dock and star-border CTA.
+- **Footer:** social links, dynamic copyright year and back-to-top button.
+- **Premium styling utilities:** `text-gradient`, `text-outline`, `bg-grid`,
+  `glass`, edge-fade masks, custom gradient scrollbar and selection colors,
+  Space Grotesk + Inter typography.
+- **Accessibility & performance:** `prefers-reduced-motion` support
+  (`MotionConfig`), aria-labels on icon buttons, keyboard-focusable dock,
+  lazy-loaded SplashCursor gated to fine-pointer devices.
+- **Single source of truth:** all content (name, socials, skills, projects,
+  stats) lives in `src/data/portfolio.ts`.
+
+### Fixed
+
+- Skills marquee rendered one row per skill (12 stacked rows); now renders
+  exactly two full rows scrolling in opposite directions.
+- `SplashCursor` had no effect cleanup — added proper cleanup so React
+  StrictMode (dev) no longer duplicates WebGL contexts, animation loops or
+  event listeners.
+- Type-only imports (`Transition`, `Easing`, `ReactNode`, `HTMLAttributes`,
+  `RefObject`) moved to `import type` to satisfy `verbatimModuleSyntax`.
+- `StarBorder` and `Dock` made theme-aware (light + dark styling).
+
+[1.0.0]: https://github.com/placeholder/freebuff-test/releases/tag/v1.0.0
