@@ -13,6 +13,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
+- **SEO polish:** added `public/sitemap.xml` (homepage, weekly
+  changefreq) and `public/robots.txt` (allows all crawlers, points to the
+  sitemap) so search engines can discover and index the site.
+- **Structured data:** added JSON-LD (`Person` + `WebSite` schema with
+  name, role, email and GitHub link), a canonical URL and a `twitter:card`
+  meta tag in `index.html` for rich Google results and better link
+  previews.
 - **Live deployment:** site deployed to Vercel at
   `https://portfolio-lovat-iota-qkyfhibrkc.vercel.app/` (auto-redeploys on
   every push to `main`). Added `og:url` meta tag and a live-site link in

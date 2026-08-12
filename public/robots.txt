@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://portfolio-lovat-iota-qkyfhibrkc.vercel.app/sitemap.xml
